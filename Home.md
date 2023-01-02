@@ -1,4 +1,4 @@
-Event[s Test Discord Slash Command's
+Event's Test Discord Slash Command's
 
 
       /akinator 
